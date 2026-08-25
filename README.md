@@ -1,3 +1,5 @@
+
+
 # CARE
 
 PyTorch Implementation of our TIP paper:
@@ -107,7 +109,7 @@ python train.py \
 --task $task_name
 ```
 
-For `CAbase`, `CARE`, and `Concept` tasks:
+For `CABase`, `CARE`, and `Concept` tasks:
 ```
 python train.py \
 --dataset $dataset_name \
